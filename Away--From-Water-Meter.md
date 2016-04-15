@@ -75,14 +75,16 @@
 
 （局限性：IPv6的访问是裸连的,不过国内大部分网站并没有对IPv6开放滋磁所以并不会用IPv6直连，而且分配的IP是动态的学校的服务器应该没有记录）
 
-##方案 2 XX-Net(GAE)
-在方案一基础上参考项目 [XX-Net](https://github.com/XX-net/XX-Net)
+~~##方案 2 XX-Net(GAE)~~
+~~在方案一基础上参考项目 [XX-Net](https://github.com/XX-net/XX-Net)~~
 
-中文文档[链接](https://github.com/XX-net/XX-Net/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3)
+~~中文文档[链接](https://github.com/XX-net/XX-Net/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3)~~
 
-在设置里勾选教育网模式后便可以通过IPv6用GoogleAppEngine来中转访问([部署自己的appid](https://github.com/XX-net/XX-Net/wiki/how-to-create-my-appids)更加安全)
+~~在设置里勾选教育网模式后便可以通过IPv6用GoogleAppEngine来中转访问([部署自己的appid](https://github.com/XX-net/XX-Net/wiki/how-to-create-my-appids)更加安全)~~
 
-(局限性：Google的服务器访问某些大陆服务器会受限)
+~~(局限性：Google的服务器访问某些大陆服务器会受限)~~
+
+诶，诶诶！！oAgent貌似只有混淆没有加迷，好作死。。。
 
 ##方案 3 TOR（有些麻烦） 
 网络匿名鼎鼎大名的TOR当然最安全然而我没试过，只是听说IPv6可以直接架网桥......
